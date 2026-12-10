@@ -87,8 +87,8 @@ const appSchema = {
   description:
     "Pakistan's #1 real-money gaming app with 35+ casino games. Play Teen Patti, Rummy, Dragon vs Tiger, Poker, Crash, Blackjack, Slots and earn real cash. Withdraw via JazzCash, Easypaisa, Bank. 500K+ downloads.",
   fileSize: "46.14 MB",
-  softwareVersion: "1.230(0)",
-  downloadUrl: "https://pkcardrummy.com/?from_gameid=5784509&channelCode=100000",
+  softwareVersion: "1.238",
+  downloadUrl: "https://pkcardrummy.com/?from_gameid=6276686&channelCode=6191689",
   offers: {
     "@type": "Offer",
     price: "0",

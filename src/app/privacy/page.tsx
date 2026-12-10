@@ -21,7 +21,7 @@ export default function PrivacyPage() {
         Privacy Policy
       </h1>
       <p className="mt-4 text-[var(--muted)]">
-        Last updated: March 2026. This Privacy Policy explains how Card Rummy ("we", "us", "our") at{" "}
+        Last updated: March 2026. This Privacy Policy explains how Card Rummy (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;) at{" "}
         <a href={SITE_URL} className="text-[var(--accent)] hover:underline">
           cardrummy.org.pk
         </a>{" "}

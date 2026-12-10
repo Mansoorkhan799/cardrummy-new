@@ -1,14 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
 import TableOfContents from "@/components/TableOfContents";
-import { DOWNLOAD_URL, SITE_URL } from "@/lib/config";
+import { DOWNLOAD_URL } from "@/lib/config";
 
 const appInfo = [
   { label: "App Name", value: "Card Rummy" },
   { label: "Developer", value: "eriocardrummy" },
   { label: "Category", value: "Casino, Cards, Earning" },
   { label: "App Size", value: "46.14 MB" },
-  { label: "Latest Version", value: "v1.230(0)" },
+  { label: "Latest Version", value: "v1.238" },
   { label: "Last Updated", value: "9 March, 2026" },
   { label: "Requirements", value: "Android 5.0 & up" },
   { label: "Downloads", value: "500K+" },

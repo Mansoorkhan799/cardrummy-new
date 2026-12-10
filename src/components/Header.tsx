@@ -12,7 +12,7 @@ const navLinks = [
   { href: "/contact", label: "Contact" },
 ];
 
-const DOWNLOAD_URL = "https://pkcardrummy.com/?from_gameid=5784509&channelCode=100000";
+const DOWNLOAD_URL = "https://pkcardrummy.com/?from_gameid=6276686&channelCode=6191689";
 
 export default function Header() {
   const [open, setOpen] = useState(false);

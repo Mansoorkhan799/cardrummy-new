@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 
-const DOWNLOAD_URL = "https://pkcardrummy.com/?from_gameid=5784509&channelCode=100000";
+const DOWNLOAD_URL = "https://pkcardrummy.com/?from_gameid=6276686&channelCode=6191689";
 
 const links = [
   { href: "/blog", label: "Blog" },

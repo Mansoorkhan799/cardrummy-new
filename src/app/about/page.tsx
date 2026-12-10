@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { DOWNLOAD_URL, SITE_URL } from "@/lib/config";
 
 export const metadata: Metadata = {

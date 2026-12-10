@@ -71,7 +71,7 @@ export default function DownloadCardRummyBlog() {
           >
             Download Card Rummy APK
           </a>
-          <span className="text-sm text-[var(--muted)]">v1.230 • 46.14 MB • Android 5.0+</span>
+          <span className="text-sm text-[var(--muted)]">v1.238 • 46.14 MB • Android 5.0+</span>
         </div>
       </header>
 
@@ -82,7 +82,7 @@ export default function DownloadCardRummyBlog() {
             <Link href="/" className="text-[var(--accent)] hover:underline">Card Rummy</Link> APK is the Android installation file for Pakistan&apos;s most popular real-money gaming app. Since the app is not available on the Google Play Store, you download the APK file directly from the official website and install it manually. The app is completely free to download and offers <Link href="/blog/best-games-to-play" className="text-[var(--accent)] hover:underline">35+ casino-style games</Link> including Teen Patti, Rummy, Dragon vs Tiger, Poker, Crash, Blackjack, Mines, and Slots.
           </p>
           <p className="mt-3 text-[var(--muted)]">
-            The latest version (v1.230) is 46.14 MB in size and works on Android 5.0 and above. It supports JazzCash, Easypaisa, and bank transfers for deposits and withdrawals.
+            The latest version (v1.238) is 46.14 MB in size and works on Android 5.0 and above. It supports JazzCash, Easypaisa, and bank transfers for deposits and withdrawals.
           </p>
         </section>
 
